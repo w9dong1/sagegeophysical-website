@@ -1,302 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sage Geophysical LLC</title>
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SAGE Geophysical LLC provides geophysical data services, industry intelligence, strategic advisory, and technical training for the global energy sector.">
+<meta name="theme-color" content="#0b2e59">
+<title>SAGE Geophysical LLC | Strategic Advisory and Global Expertise</title>
 <style>
-:root {
-    --primary: #1e3a5f;
-    --secondary: #3d6d8f;
-    --accent: #6a9c89;
-    --light: #f5f7fa;
-    --dark: #1c2431;
-    --white: #ffffff;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
-    color: var(--dark);
-    background: var(--light);
-}
-
-header {
-    background: linear-gradient(rgba(30,58,95,.85), rgba(30,58,95,.85)),
-                url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80');
-    background-size: cover;
-    background-position: center;
-    color: white;
-    text-align: center;
-    padding: 120px 20px;
-}
-
-header h1 {
-    font-size: 3rem;
-    margin-bottom: 20px;
-}
-
-header p {
-    font-size: 1.3rem;
-    max-width: 700px;
-    margin: auto;
-}
-
-nav {
-    background: var(--primary);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-nav ul {
-    display: flex;
-    justify-content: center;
-    list-style: none;
-    flex-wrap: wrap;
-}
-
-nav li {
-    margin: 0;
-}
-
-nav a {
-    display: block;
-    color: white;
-    text-decoration: none;
-    padding: 16px 22px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    background: var(--secondary);
-}
-
-.container {
-    max-width: 1100px;
-    margin: auto;
-    padding: 70px 20px;
-}
-
-section h2 {
-    font-size: 2rem;
-    color: var(--primary);
-    margin-bottom: 20px;
-}
-
-.about p,
-.contact p {
-    margin-bottom: 15px;
-}
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 25px;
-    margin-top: 30px;
-}
-
-.service-card {
-    background: white;
-    border-radius: 8px;
-    padding: 25px;
-    box-shadow: 0 4px 12px rgba(0,0,0,.08);
-}
-
-.service-card h3 {
-    color: var(--primary);
-    margin-bottom: 15px;
-}
-
-.highlight {
-    background: white;
-    text-align: center;
-    padding: 80px 20px;
-}
-
-.highlight h2 {
-    margin-bottom: 20px;
-}
-
-.highlight p {
-    max-width: 800px;
-    margin: auto;
-    font-size: 1.1rem;
-}
-
-.contact-box {
-    background: white;
-    padding: 30px;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,.08);
-}
-
-footer {
-    background: var(--primary);
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
-
-.button {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 22px;
-    background: var(--accent);
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-}
-
-.button:hover {
-    opacity: 0.9;
-}
-
-@media (max-width:600px) {
-    header h1 {
-        font-size: 2.2rem;
-    }
-
-    header p {
-        font-size: 1rem;
-    }
-}
+:root{--navy:#0b2e59;--navy2:#123e70;--green:#16833d;--green2:#eaf4ed;--ink:#1d2b3a;--muted:#607080;--line:#dce4e9;--paper:#fff;--soft:#f5f8fa;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Segoe UI",Aptos,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.topline{height:5px;background:linear-gradient(90deg,var(--green) 0 34%,var(--navy) 34% 100%)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(220,228,233,.85)}.nav{height:86px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand img{display:block;width:270px;max-height:72px;object-fit:contain}.links{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:650;color:#34475a}.links a:hover{color:var(--green)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:5px;padding:12px 19px;background:var(--green);color:white;font-weight:650;font-size:13px;letter-spacing:.02em;transition:.2s}.nav-cta:hover,.btn:hover{background:#106b32;transform:translateY(-1px)}.menu{display:none;border:1px solid var(--line);background:white;border-radius:5px;padding:9px 12px;color:var(--navy);font-size:20px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(118deg,#f7fafc 0%,#fff 55%,#f0f6f2 100%);padding:100px 0 92px}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(22,131,61,.10);border-radius:50%;right:-150px;top:-180px;box-shadow:0 0 0 45px rgba(22,131,61,.025),0 0 0 95px rgba(11,46,89,.02)}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:70px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:11px;font-weight:750;letter-spacing:.18em;text-transform:uppercase}.eyebrow:before{content:"";height:2px;width:30px;background:var(--green)}h1{font-size:clamp(40px,5vw,64px);line-height:1.08;letter-spacing:-.045em;color:var(--navy);margin:20px 0 20px;font-weight:720}.hero p{font-size:18px;color:#536476;max-width:620px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn.secondary{background:white;color:var(--navy);border:1px solid #cbd6df}.btn.secondary:hover{background:var(--soft)}.hero-logo{background:white;border:1px solid #e7edf0;border-radius:12px;padding:24px;box-shadow:0 20px 55px rgba(17,49,76,.08)}.hero-logo img{display:block;width:100%;height:auto}.hero-note{margin-top:15px;text-align:center;color:#718091;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:24px 0}.trust-item{padding:0 28px;border-right:1px solid var(--line)}.trust-item:first-child{padding-left:0}.trust-item:last-child{border:0}.trust-item strong{display:block;color:var(--navy);font-size:15px}.trust-item span{color:var(--muted);font-size:12px}
+section{padding:88px 0}.section-head{max-width:700px;margin-bottom:42px}.kicker{font-size:11px;font-weight:750;letter-spacing:.17em;color:var(--green);text-transform:uppercase}.section-head h2{font-size:clamp(30px,3.5vw,43px);line-height:1.15;letter-spacing:-.035em;color:var(--navy);margin:12px 0}.section-head p{color:var(--muted);font-size:16px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:start}.about-copy p{color:#536476;margin:0 0 17px}.feature-panel{background:var(--navy);border-radius:9px;padding:34px;color:white;position:relative;overflow:hidden}.feature-panel:after{content:"";position:absolute;right:-75px;bottom:-125px;width:260px;height:260px;border:1px solid rgba(255,255,255,.14);border-radius:50%;box-shadow:0 0 0 30px rgba(255,255,255,.035),0 0 0 65px rgba(255,255,255,.025)}.feature-panel h3{font-size:22px;margin:0 0 18px;position:relative;z-index:1}.feature-panel ul{padding:0;margin:0;list-style:none;position:relative;z-index:1}.feature-panel li{padding:11px 0;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:#e3edf5}.feature-panel li:before{content:"✓";color:#6ed08a;font-weight:800;margin-right:12px}
+.services{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e3e9ed;border-radius:8px;padding:28px 25px;min-height:245px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 32px rgba(15,45,73,.08);border-color:#cbded1}.icon{width:43px;height:43px;border-radius:8px;background:var(--green2);display:grid;place-items:center;color:var(--green);font-size:20px;font-weight:700;margin-bottom:20px}.card h3{font-size:18px;color:var(--navy);margin:0 0 10px}.card p{font-size:14px;color:var(--muted);margin:0}.sectors-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}.sector-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sector{border:1px solid var(--line);border-radius:6px;padding:19px;background:white}.sector b{display:block;color:var(--navy);font-size:15px}.sector span{font-size:12px;color:var(--muted)}.sector-intro{color:var(--muted)}
+.expertise{background:linear-gradient(120deg,#0b2e59,#123f70);color:white}.expertise .kicker{color:#8fe0a7}.expertise h2{color:white}.expertise .section-head p{color:#d0dce7}.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.expertise-item{border-top:2px solid #5dc17c;padding:22px 4px 0}.expertise-item strong{font-size:17px;display:block;margin-bottom:8px}.expertise-item p{font-size:13px;color:#d0dce7;margin:0}.model{background:#fff}.model-box{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:#f5f8fa;border:1px solid #e3e9ed;border-radius:9px;padding:38px}.model-box h3{color:var(--navy);font-size:24px;line-height:1.2;margin:0 0 12px}.model-box p{color:var(--muted);margin:0}.model-points{display:grid;grid-template-columns:1fr 1fr;gap:14px}.model-point{background:white;border:1px solid #e4eaee;padding:17px;border-radius:6px}.model-point b{display:block;color:var(--navy);font-size:14px}.model-point span{font-size:12px;color:var(--muted)}
+.contact{background:#f4f8f5}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:start}.contact h2{font-size:40px;line-height:1.15;color:var(--navy);margin:12px 0}.contact p{color:var(--muted)}.contact-card{background:white;border:1px solid var(--line);padding:28px;border-radius:8px}.contact-card h3{margin:0 0 10px;color:var(--navy)}.contact-card p{font-size:13px}.contact-card .note{background:#f5f8fa;border-left:3px solid var(--green);padding:12px 14px;font-size:12px;color:#536476;margin-top:18px}.contact-card label{display:block;font-size:12px;font-weight:650;color:#415366;margin:13px 0 5px}.contact-card input,.contact-card textarea{width:100%;border:1px solid #d5dfe5;border-radius:4px;padding:11px;font:inherit;font-size:13px}.contact-card textarea{min-height:90px;resize:vertical}.contact-card button{border:0;cursor:pointer;margin-top:15px}.contact-card .form-status{font-size:12px;color:var(--green);min-height:18px}
+footer{background:#081f3d;color:#d7e2ec;padding:42px 0 24px}.footer-top{display:flex;justify-content:space-between;align-items:center;gap:30px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.15)}.footer-brand img{width:245px;background:white;border-radius:4px;padding:5px}.footer-nav{display:flex;gap:22px;flex-wrap:wrap;font-size:12px}.footer-nav a:hover{color:#8fe0a7}.legal{display:flex;justify-content:space-between;gap:20px;padding-top:20px;font-size:11px;color:#a9bac9}.legal p{margin:0}.disclaimer{max-width:720px}
+@media(max-width:900px){.links{gap:14px}.hero-grid{gap:35px}.about-grid,.sectors-grid{gap:35px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:72px}.brand img{width:205px}.menu{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:18px 24px;flex-direction:column;align-items:flex-start}.links.open{display:flex}.nav-cta{display:none}.hero{padding:64px 0}.hero-grid,.about-grid,.sectors-grid,.contact-grid,.model-box{grid-template-columns:1fr}.hero-grid{gap:35px}.hero p{font-size:16px}.hero-logo{padding:14px}.trust-grid{grid-template-columns:1fr;gap:17px;padding:20px 0}.trust-item{padding:0!important;border:0!important}.trust-item strong{font-size:14px}section{padding:65px 0}.cards,.expertise-grid{grid-template-columns:1fr}.card{min-height:0}.sector-list{gap:9px}.sector{padding:14px}.model-box{padding:24px}.model-points{grid-template-columns:1fr 1fr}.contact h2{font-size:34px}.footer-top,.legal{align-items:flex-start;flex-direction:column}.footer-nav{gap:14px}}
 </style>
 </head>
-
 <body>
-
-<header>
-    <h1>Sage Geophysical LLC</h1>
-    <p>
-        Practical Geoscience Solutions for Energy, Environmental,
-        and Resource Development Projects.
-    </p>
-</header>
-
-<nav>
-    <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#expertise">Expertise</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
-
-<section id="about" class="container about">
-    <h2>About Us</h2>
-    <p>
-        Sage Geophysical LLC provides independent geophysical consulting
-        services focused on subsurface characterization, seismic interpretation,
-        integrated geoscience analysis, and technical project support.
-    </p>
-
-    <p>
-        We help clients make informed decisions by transforming complex
-        geophysical and geological data into actionable insights.
-    </p>
-</section>
-
-<section id="services" class="container">
-    <h2>Services</h2>
-
-    <div class="services-grid">
-
-        <div class="service-card">
-            <h3>Seismic Interpretation</h3>
-            <p>
-                Structural and stratigraphic interpretation,
-                fault analysis, horizon mapping,
-                and prospect evaluation.
-            </p>
-        </div>
-
-        <div class="service-card">
-            <h3>Reservoir Characterization</h3>
-            <p>
-                Integrated geophysical and geological analysis
-                to improve understanding of subsurface reservoirs.
-            </p>
-        </div>
-
-        <div class="service-card">
-            <h3>Well Log Integration</h3>
-            <p>
-                Correlation of well data and seismic datasets
-                for improved subsurface models.
-            </p>
-        </div>
-
-        <div class="service-card">
-            <h3>Technical Due Diligence</h3>
-            <p>
-                Independent evaluation of exploration,
-                development, and acquisition opportunities.
-            </p>
-        </div>
-
-        <div class="service-card">
-            <h3>Project Support</h3>
-            <p>
-                Technical reviews, data quality assessments,
-                and consulting for geoscience projects.
-            </p>
-        </div>
-
-        <div class="service-card">
-            <h3>Custom Consulting</h3>
-            <p>
-                Tailored geophysical solutions designed
-                to meet your project's unique requirements.
-            </p>
-        </div>
-
-    </div>
-</section>
-
-<section id="expertise" class="highlight">
-    <h2>Why Sage Geophysical?</h2>
-
-    <p>
-        We combine scientific rigor, industry experience,
-        and practical project execution to deliver reliable,
-        cost-effective geophysical consulting services.
-    </p>
-</section>
-
-<section id="contact" class="container contact">
-    <h2>Contact</h2>
-
-    <div class="contact-box">
-        <p><strong>Sage Geophysical LLC</strong></p>
-
-        <p>Email: info@sagegeophysical.com</p>
-
-        <p>
-            Contact us to discuss consulting opportunities,
-            technical evaluations, and project support needs.
-        </p>
-
-        <a class="button"
-           href="mailto:info@sagegeophysical.com">
-           Contact Us
-        </a>
-    </div>
-</section>
-
-<footer>
-    <p>
-        © 2026 Sage Geophysical LLC. All Rights Reserved.
-    </p>
-</footer>
-
-</body>
-</html>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="SAGE Geophysical home"><img src="assets/sage-geophysical-logo.png" alt="SAGE Geophysical LLC — Strategic Advisory and Global Expertise"></a>
+<nav class="links" id="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#sectors">Energy sectors</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#contact">Discuss an Engagement&nbsp; →</a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Independent geophysical advisory</div>
+<h1>Insight beneath the surface.<br><span style="color:var(--green)">Perspective beyond it.</span></h1>
+<p>SAGE Geophysical LLC brings geophysical expertise, industry intelligence, and strategic advisory together to support informed decisions across the global energy landscape.</p>
+<div class="hero-actions"><a class="btn" href="#services">Explore our capabilities&nbsp; →</a><a class="btn secondary" href="#about">About SAGE</a></div>
+</div><div><div class="hero-logo"><img src="assets/sage-geophysical-logo.png" alt="SAGE Geophysical LLC corporate logo"></div><div class="hero-note">Strategic Advisory and Global Expertise</div></div></div></section>
+<div class="trust"><div class="wrap trust-grid"><div class="trust-item"><strong>30+ years of experience</strong><span>Geophysics, geoscience, and energy-sector operations</span></div><div class="trust-item"><strong>Doctoral-level expertise</strong><span>PhD in Geophysics</span></div><div class="trust-item"><strong>Global energy perspective</strong><span>Technical and management leadership experience</span></div></div></div>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">About SAGE</div><h2>Experience that connects technical depth with strategic decisions.</h2><p>SAGE Geophysical LLC is a Texas limited liability company focused on knowledge-led professional services, geophysical information, and advisory support for the energy industry.</p></div><div class="about-grid"><div class="about-copy"><p>The company’s work is grounded in more than three decades of professional experience in geophysics, geoscience, and energy-sector operations, including technical and management leadership roles within a major international energy company.</p><p>With a PhD in Geophysics and experience in technical risk evaluation, high-value decision-making, and project leadership, the company is positioned to help clients assess complex subsurface and commercial questions with clarity.</p><p>SAGE’s approach is built around specialized knowledge, analytical capability, and practical industry understanding.</p></div><div class="feature-panel"><h3>Our guiding principles</h3><ul><li>Evidence-led technical assessment</li><li>Independent, strategic perspective</li><li>Practical commercial awareness</li><li>Responsible handling of data and intellectual property</li><li>Knowledge transfer and professional development</li></ul></div></div></div></section>
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div class="kicker">What we do</div><h2>Specialized capabilities for complex energy challenges.</h2><p>Our service areas reflect the company’s stated business purpose and are designed to support technical understanding, strategic planning, and capability development.</p></div><div class="cards">
+<article class="card"><div class="icon">⌁</div><h3>Geophysical Data Services</h3><p>Licensing, acquisition, processing, and interpretation of geophysical and subsurface data to inform technical and commercial evaluation.</p></article>
+<article class="card"><div class="icon">◎</div><h3>Industry Intelligence & Advisory</h3><p>Geophysical industry intelligence and strategic advisory services to support decisions, opportunity assessment, and technical risk evaluation.</p></article>
+<article class="card"><div class="icon">▤</div><h3>Training & Executive Development</h3><p>Technical and commercial training, education, and professional or executive development programs tailored to industry needs.</p></article>
+<article class="card"><div class="icon">⌘</div><h3>Proprietary Tools & Methods</h3><p>Development of specialized tools, datasets, software, analytical frameworks, and methodologies.</p></article>
+<article class="card"><div class="icon">⌖</div><h3>Subsurface Evaluation</h3><p>Geoscience and geophysical insight to support subsurface understanding and evaluation across energy applications.</p></article>
+<article class="card"><div class="icon">↗</div><h3>Strategic Collaboration</h3><p>Engagement with clients, advisors, contractors, and technical collaborators through consulting, licensing, and training arrangements.</p></article>
+</div></div></section>
+<section id="sectors"><div class="wrap sectors-grid"><div><div class="kicker">Energy sectors</div><div class="section-head" style="margin-bottom:0"><h2>Supporting a changing global energy landscape.</h2><p class="sector-intro">The company’s stated scope includes services supporting established and emerging parts of the global energy industry.</p></div></div><div class="sector-list"><div class="sector"><b>Oil & Gas</b><span>Geophysical and subsurface data insight</span></div><div class="sector"><b>Geothermal</b><span>Geoscience support for geothermal opportunities</span></div><div class="sector"><b>Carbon Capture & Storage</b><span>Subsurface knowledge for CCS applications</span></div><div class="sector"><b>Emerging Energy</b><span>Advisory support for evolving energy sectors</span></div></div></div></section>
+<section class="expertise" id="expertise"><div class="wrap"><div class="section-head"><div class="kicker">Professional foundation</div><h2>Technical credibility. Leadership perspective.</h2><p>The company’s professional positioning is based on the experience and qualifications described in its Operating Agreement.</p></div><div class="expertise-grid"><div class="expertise-item"><strong>Three decades of experience</strong><p>More than 30 years in geophysics, geoscience, and energy-sector operations.</p></div><div class="expertise-item"><strong>Advanced geophysical education</strong><p>Doctoral degree (PhD) in Geophysics.</p></div><div class="expertise-item"><strong>Technical & management leadership</strong><p>Leadership experience in a major international energy company, including complex programs and multidisciplinary teams.</p></div></div></div></section>
+<section class="model"><div class="wrap"><div class="model-box"><div><div class="kicker">Our operating approach</div><h3>A knowledge-based, advisory-led business model.</h3><p>SAGE is structured as a professional services and intellectual-property-driven firm, leveraging specialized expertise and analytical work. Its stated operating model is low in fixed overhead and does not depend on direct field operations, drilling, or heavy equipment ownership.</p></div><div class="model-points"><div class="model-point"><b>Specialized knowledge</b><span>Expertise as a core business asset</span></div><div class="model-point"><b>Data & analysis</b><span>Geophysical information and interpretation</span></div><div class="model-point"><b>Professional services</b><span>Consulting, advisory, and training</span></div><div class="model-point"><b>Intellectual capital</b><span>Tools, datasets, software, and methods</span></div></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="kicker">Start a conversation</div><h2>Bring your subsurface or strategic question to SAGE.</h2><p>For consulting, data services, training, or collaboration inquiries, use the contact details provided by SAGE Geophysical LLC.</p><p style="font-size:13px">We welcome professional inquiries from organizations working across the global energy sector.</p></div><div class="contact-card"><h3>Contact SAGE Geophysical LLC</h3><p>Share a brief description of your inquiry. The website contact form will need to be connected to the company’s designated email address or form service before publication.</p><form id="contactForm"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"><label for="email">Business email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"><label for="topic">How can we help?</label><textarea id="topic" name="topic" required placeholder="Tell us briefly about your inquiry"></textarea><button class="btn" type="submit">Prepare inquiry&nbsp; →</button><div class="form-status" id="formStatus" aria-live="polite"></div></form><div class="note">For privacy, the company’s principal office address from the Operating Agreement is not displayed on this public-facing draft. Add an approved business mailing address and contact email before launch.</div></div></div></section>
+</main>
+<footer><div class="wrap"><div class="footer-top"><a class="footer-brand" href="#home"><img src="assets/sage-geophysical-logo.png" alt="SAGE Geophysical LLC"></a><nav class="footer-nav"><a href="#about">About</a><a href="#services">Services</a><a href="#sectors">Energy sectors</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></nav></div><div class="legal"><p>© <span id="year">2026</span> SAGE Geophysical LLC. All rights reserved.</p><p class="disclaimer">Website content is a general company overview, not a representation of any specific project result, professional certification, or guarantee of service availability. Engagements are subject to separate written agreements.</p></div></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formStatus').textContent='This preview form is not connected yet. Add the company email or a form endpoint before publishing.';});
+</script>
+</body></html>
